@@ -1,0 +1,30 @@
+{
+  "id": "tattoo-body-art-studio-manager",
+  "title": "Tattoo Body Art Studio Manager App",
+  "industry": "Retail, Commerce & Consumer",
+  "industryId": "retail-commerce-consumer",
+  "specialization": "Tattoo Body Art Studio Manager",
+  "sourcePlatformGroup": "local-services-platform",
+  "sources": [
+    "AIAnimalShelterRescueManager",
+    "AIDanceStudioManager",
+    "AIMartialArtDojoManager",
+    "AITattooBodyArtStudioManager"
+  ],
+  "featureCount": 207,
+  "candidateFeatureCount": 319,
+  "eliminatedSimilarFeatures": 112,
+  "evidenceCount": 499,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 1,
+    "seededTables": 16,
+    "seededRows": 260
+  },
+  "visibleFeatureCount": 8,
+  "featureVisibilityMode": "seeded-or-ai"
+}
