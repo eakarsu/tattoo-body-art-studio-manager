@@ -11,12 +11,12 @@
     "AIMartialArtDojoManager",
     "AITattooBodyArtStudioManager"
   ],
-  "featureCount": 203,
-  "candidateFeatureCount": 331,
-  "eliminatedSimilarFeatures": 128,
-  "evidenceCount": 508,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "featureCount": 226,
+  "candidateFeatureCount": 353,
+  "eliminatedSimilarFeatures": 127,
+  "evidenceCount": 538,
+  "aiPageCount": 29,
+  "sourceAIPageCount": 29,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
@@ -25,6 +25,6 @@
     "seededTables": 0,
     "seededRows": 0
   },
-  "visibleFeatureCount": 108,
-  "featureVisibilityMode": "source-backed-fallback"
+  "visibleFeatureCount": 29,
+  "featureVisibilityMode": "seeded-or-ai"
 }

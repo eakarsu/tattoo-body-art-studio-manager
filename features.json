@@ -214,6 +214,162 @@
     ]
   },
   {
+    "name": "Aftercare Personalizer",
+    "canonicalKey": "aftercare personalizer",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/personalize-aftercare"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:60",
+        "route": "/ai/personalize-aftercare",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Competition Strategy",
+    "canonicalKey": "ai competition strategy",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=competition-strategy"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:34",
+        "route": "/ai-advanced?tool=competition-strategy",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Parent Communication",
+    "canonicalKey": "ai communication parent",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=parent-communication"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:23",
+        "route": "/ai-advanced?tool=parent-communication",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Photo Tagging",
+    "canonicalKey": "ai photo tagging",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=photo-tagging"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:121",
+        "route": "/ai-advanced?tool=photo-tagging",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Recital Program",
+    "canonicalKey": "ai program recital",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=recital-program"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:13",
+        "route": "/ai-advanced?tool=recital-program",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "AI Student Placement",
+    "canonicalKey": "ai placement student",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=student-placement"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:6",
+        "route": "/ai-advanced?tool=student-placement",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Animals",
     "canonicalKey": "animal",
     "aliases": [
@@ -1655,6 +1811,32 @@
     ]
   },
   {
+    "name": "Class Description Generator",
+    "canonicalKey": "class description generator",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai?tool=class-description"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIFeaturesPage.jsx:7",
+        "route": "/ai?tool=class-description",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Class Optimization",
     "canonicalKey": "class optimization",
     "aliases": [],
@@ -1885,6 +2067,32 @@
     ]
   },
   {
+    "name": "Consent Form Customizer",
+    "canonicalKey": "consent customizer form",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/customize-consent"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:42",
+        "route": "/ai/customize-consent",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Consent Page",
     "canonicalKey": "consent",
     "aliases": [
@@ -1987,9 +2195,11 @@
     "canonicalKey": "budget costume forecaster",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=costume-budget-forecaster",
       "/costume-budget-forecaster"
     ],
     "sourceProjects": [
@@ -1999,6 +2209,13 @@
       "retail-commerce-consumer/tattoo-body-art-studio-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:85",
+        "route": "/ai-advanced?tool=costume-budget-forecaster",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIDanceStudioManager",
@@ -2030,6 +2247,32 @@
         "sourceProject": "AIDanceStudioManager",
         "path": "server/routes/ai.js:189",
         "route": "/costume-design",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Costume Design Brief",
+    "canonicalKey": "brief costume design",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai?tool=costume-design"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIFeaturesPage.jsx:20",
+        "route": "/ai?tool=costume-design",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -2225,6 +2468,41 @@
         "sourceProject": "AITattooBodyArtStudioManager",
         "path": "server/routes/ai.js:135",
         "route": "/customize-consent",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Demand Forecast",
+    "canonicalKey": "demand forecast",
+    "aliases": [],
+    "kinds": [
+      "ai-page",
+      "api"
+    ],
+    "routes": [
+      "/ai/demand-forecast",
+      "/demand-forecast"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:122",
+        "route": "/ai/demand-forecast",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/routes/ai.js:500",
+        "route": "/demand-forecast",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -2542,6 +2820,32 @@
         "sourceProject": "AIDanceStudioManager",
         "path": "client/src/pages/FinancialReportsPage.jsx",
         "route": "/FinancialReportsPage",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Flash Design Generator",
+    "canonicalKey": "design flash generator",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-design"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:7",
+        "route": "/ai/generate-design",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -3865,6 +4169,32 @@
     ]
   },
   {
+    "name": "Healing Tracker",
+    "canonicalKey": "healing tracker",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/healing"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/HealingTrackerPage.js:1",
+        "route": "/healing",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Healing Tracker Page",
     "canonicalKey": "healing tracker",
     "aliases": [],
@@ -4836,6 +5166,32 @@
     ]
   },
   {
+    "name": "Message Drafter",
+    "canonicalKey": "drafter message",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/draft-message"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:139",
+        "route": "/ai/draft-message",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Microchip Lookup",
     "canonicalKey": "lookup microchip",
     "aliases": [],
@@ -4866,9 +5222,11 @@
     "canonicalKey": "multilingual parent portal",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=multilingual-parent-portal",
       "/multilingual-parent-portal"
     ],
     "sourceProjects": [
@@ -4878,6 +5236,13 @@
       "retail-commerce-consumer/tattoo-body-art-studio-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:108",
+        "route": "/ai-advanced?tool=multilingual-parent-portal",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIDanceStudioManager",
@@ -4942,9 +5307,11 @@
     "canonicalKey": "music suggestion",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai?tool=music-suggestions",
       "/music-suggestions"
     ],
     "sourceProjects": [
@@ -4954,6 +5321,13 @@
       "retail-commerce-consumer/tattoo-body-art-studio-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIFeaturesPage.jsx:73",
+        "route": "/ai?tool=music-suggestions",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIDanceStudioManager",
@@ -5475,6 +5849,32 @@
     ]
   },
   {
+    "name": "Portfolio Style Classifier",
+    "canonicalKey": "classifier portfolio style",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/portfolio-classify"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:112",
+        "route": "/ai/portfolio-classify",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Predictive Talent Identification",
     "canonicalKey": "identification predictive talent",
     "aliases": [],
@@ -5522,6 +5922,32 @@
         "sourceProject": "AIDanceStudioManager",
         "path": "server/routes/ai.js:207",
         "route": "/program-book",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Program Book Content",
+    "canonicalKey": "book content program",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai?tool=program-book"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIFeaturesPage.jsx:47",
+        "route": "/ai?tool=program-book",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -5731,6 +6157,32 @@
     ]
   },
   {
+    "name": "Recital Choreography Copilot",
+    "canonicalKey": "choreography copilot recital",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=recital-choreography"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:44",
+        "route": "/ai-advanced?tool=recital-choreography",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Recital Competition Optimization",
     "canonicalKey": "competition optimization recital",
     "aliases": [],
@@ -5911,6 +6363,32 @@
     ]
   },
   {
+    "name": "Routine Scoring Analysis",
+    "canonicalKey": "analysis routine scoring",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai?tool=routine-scoring"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIFeaturesPage.jsx:34",
+        "route": "/ai?tool=routine-scoring",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Schedules Competitions Recitals Lack AI Endpoints For Schedu",
     "canonicalKey": "ai competition endpoint for lack recital schedu schedule",
     "aliases": [],
@@ -6015,6 +6493,32 @@
     ]
   },
   {
+    "name": "Smart Booking Engine",
+    "canonicalKey": "booking engine smart",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/smart-booking"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/SmartBookingPage.js:1",
+        "route": "/smart-booking",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Smart Booking Page",
     "canonicalKey": "booking smart",
     "aliases": [
@@ -6046,6 +6550,58 @@
         "sourceProject": "AITattooBodyArtStudioManager",
         "path": "client/src/pages/SmartBookingPage.js",
         "route": "/SmartBookingPage",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Smart Class Scheduling Optimizer",
+    "canonicalKey": "class optimizer scheduling smart",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=class-scheduling-optimizer"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:61",
+        "route": "/ai-advanced?tool=class-scheduling-optimizer",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Social Media Caption Generator",
+    "canonicalKey": "caption generator media social",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/generate-caption"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:84",
+        "route": "/ai/generate-caption",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -6235,9 +6791,11 @@
     "canonicalKey": "placement student",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai?tool=student-placement",
       "/student-placement"
     ],
     "sourceProjects": [
@@ -6247,6 +6805,13 @@
       "retail-commerce-consumer/tattoo-body-art-studio-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIFeaturesPage.jsx:60",
+        "route": "/ai?tool=student-placement",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIDanceStudioManager",
@@ -6285,6 +6850,32 @@
         "sourceProject": "AIDanceStudioManager",
         "path": "server/routes/aiNew.js:354",
         "route": "/student-progress-report",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Student Progress Report Card",
+    "canonicalKey": "card progress report student",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=student-progress-report"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:73",
+        "route": "/ai-advanced?tool=student-progress-report",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -6416,6 +7007,32 @@
     ]
   },
   {
+    "name": "Style Matcher",
+    "canonicalKey": "matcher style",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai/match-style"
+    ],
+    "sourceProjects": [
+      "AITattooBodyArtStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/AIPage.js:101",
+        "route": "/ai/match-style",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Summer Intensives",
     "canonicalKey": "intensive summer",
     "aliases": [
@@ -6518,6 +7135,32 @@
     ]
   },
   {
+    "name": "Talent Show Showcase Matcher",
+    "canonicalKey": "matcher show showcase talent",
+    "aliases": [],
+    "kinds": [
+      "ai-page"
+    ],
+    "routes": [
+      "/ai-advanced?tool=talent-show-matcher"
+    ],
+    "sourceProjects": [
+      "AIDanceStudioManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:96",
+        "route": "/ai-advanced?tool=talent-show-matcher",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Teacher Balance",
     "canonicalKey": "balance teacher",
     "aliases": [],
@@ -6548,9 +7191,11 @@
     "canonicalKey": "balance teacher workload",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=teacher-workload-balance",
       "/teacher-workload-balance"
     ],
     "sourceProjects": [
@@ -6560,6 +7205,13 @@
       "retail-commerce-consumer/tattoo-body-art-studio-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:143",
+        "route": "/ai-advanced?tool=teacher-workload-balance",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIDanceStudioManager",
@@ -7431,9 +8083,11 @@
     "canonicalKey": "highlight suggestion video",
     "aliases": [],
     "kinds": [
+      "ai-page",
       "api"
     ],
     "routes": [
+      "/ai-advanced?tool=video-highlight-suggestions",
       "/video-highlight-suggestions"
     ],
     "sourceProjects": [
@@ -7443,6 +8097,13 @@
       "retail-commerce-consumer/tattoo-body-art-studio-manager"
     ],
     "evidence": [
+      {
+        "kind": "ai-page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/AIAdvancedFeaturesPage.jsx:132",
+        "route": "/ai-advanced?tool=video-highlight-suggestions",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
       {
         "kind": "api",
         "sourceProject": "AIDanceStudioManager",

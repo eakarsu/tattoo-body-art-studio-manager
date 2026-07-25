@@ -97,151 +97,151 @@
           "id": "request-intake-001",
           "state": "draft",
           "reference": "TATTOO-BOD-0001",
-          "subject": "Achievements — North Region — North Region",
+          "subject": "Achievements — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo request intake record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo request intake record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "request-intake-002",
           "state": "draft",
           "reference": "TATTOO-BOD-0002",
-          "subject": "Achievements — Enterprise Account — Enterprise Account",
+          "subject": "Achievements — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo request intake record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo request intake record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "request-intake-003",
           "state": "draft",
           "reference": "TATTOO-BOD-0003",
-          "subject": "Achievements — Quarterly Cycle — Quarterly Cycle",
+          "subject": "Achievements — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo request intake record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo request intake record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "request-intake-004",
           "state": "draft",
           "reference": "TATTOO-BOD-0004",
-          "subject": "Achievements — Priority Queue — Priority Queue",
+          "subject": "Achievements — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo request intake record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo request intake record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "request-intake-005",
           "state": "draft",
           "reference": "TATTOO-BOD-0005",
-          "subject": "Achievements — Operations Review — Operations Review",
+          "subject": "Achievements — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo request intake record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo request intake record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "request-intake-006",
           "state": "draft",
           "reference": "TATTOO-BOD-0006",
-          "subject": "Achievements — Customer Request — Customer Request",
+          "subject": "Achievements — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo request intake record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo request intake record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "request-intake-007",
           "state": "draft",
           "reference": "TATTOO-BOD-0007",
-          "subject": "Achievements — Compliance Check — Compliance Check",
+          "subject": "Achievements — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo request intake record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo request intake record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "request-intake-008",
           "state": "draft",
           "reference": "TATTOO-BOD-0008",
-          "subject": "Achievements — Service Window — Service Window",
+          "subject": "Achievements — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo request intake record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo request intake record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "request-intake-009",
           "state": "draft",
           "reference": "TATTOO-BOD-0009",
-          "subject": "Achievements — Quality Sample — Quality Sample",
+          "subject": "Achievements — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo request intake record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo request intake record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "request-intake-010",
           "state": "draft",
           "reference": "TATTOO-BOD-0010",
-          "subject": "Achievements — Management Review — Management Review",
+          "subject": "Achievements — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo request intake record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo request intake record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "request-intake-011",
           "state": "draft",
           "reference": "TATTOO-BOD-0011",
-          "subject": "Achievements — Exception Follow-up — Exception Follow-up",
+          "subject": "Achievements — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo request intake record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo request intake record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "request-intake-012",
           "state": "draft",
           "reference": "TATTOO-BOD-0012",
-          "subject": "Achievements — Evidence Package — Evidence Package",
+          "subject": "Achievements — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo request intake record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo request intake record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "request-intake-013",
           "state": "draft",
           "reference": "TATTOO-BOD-0013",
-          "subject": "Achievements — Planning Cycle — Planning Cycle",
+          "subject": "Achievements — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo request intake record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo request intake record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "request-intake-014",
           "state": "draft",
           "reference": "TATTOO-BOD-0014",
-          "subject": "Achievements — Performance Review — Performance Review",
+          "subject": "Achievements — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo request intake record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo request intake record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "request-intake-015",
           "state": "draft",
           "reference": "TATTOO-BOD-0015",
-          "subject": "Achievements — Final Verification — Final Verification",
+          "subject": "Achievements — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo request intake record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo request intake record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -341,151 +341,151 @@
           "id": "operations-queue-001",
           "state": "queued",
           "reference": "TATTOO-BOD-0001",
-          "subject": "Aftercare Page — North Region — North Region",
+          "subject": "Aftercare Page — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo operations queue record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo operations queue record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "operations-queue-002",
           "state": "queued",
           "reference": "TATTOO-BOD-0002",
-          "subject": "Aftercare Page — Enterprise Account — Enterprise Account",
+          "subject": "Aftercare Page — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo operations queue record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo operations queue record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "operations-queue-003",
           "state": "queued",
           "reference": "TATTOO-BOD-0003",
-          "subject": "Aftercare Page — Quarterly Cycle — Quarterly Cycle",
+          "subject": "Aftercare Page — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo operations queue record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo operations queue record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "operations-queue-004",
           "state": "queued",
           "reference": "TATTOO-BOD-0004",
-          "subject": "Aftercare Page — Priority Queue — Priority Queue",
+          "subject": "Aftercare Page — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo operations queue record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo operations queue record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "operations-queue-005",
           "state": "queued",
           "reference": "TATTOO-BOD-0005",
-          "subject": "Aftercare Page — Operations Review — Operations Review",
+          "subject": "Aftercare Page — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo operations queue record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo operations queue record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "operations-queue-006",
           "state": "queued",
           "reference": "TATTOO-BOD-0006",
-          "subject": "Aftercare Page — Customer Request — Customer Request",
+          "subject": "Aftercare Page — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo operations queue record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo operations queue record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "operations-queue-007",
           "state": "queued",
           "reference": "TATTOO-BOD-0007",
-          "subject": "Aftercare Page — Compliance Check — Compliance Check",
+          "subject": "Aftercare Page — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo operations queue record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo operations queue record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "operations-queue-008",
           "state": "queued",
           "reference": "TATTOO-BOD-0008",
-          "subject": "Aftercare Page — Service Window — Service Window",
+          "subject": "Aftercare Page — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo operations queue record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo operations queue record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "operations-queue-009",
           "state": "queued",
           "reference": "TATTOO-BOD-0009",
-          "subject": "Aftercare Page — Quality Sample — Quality Sample",
+          "subject": "Aftercare Page — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo operations queue record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo operations queue record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "operations-queue-010",
           "state": "queued",
           "reference": "TATTOO-BOD-0010",
-          "subject": "Aftercare Page — Management Review — Management Review",
+          "subject": "Aftercare Page — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo operations queue record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo operations queue record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "operations-queue-011",
           "state": "queued",
           "reference": "TATTOO-BOD-0011",
-          "subject": "Aftercare Page — Exception Follow-up — Exception Follow-up",
+          "subject": "Aftercare Page — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo operations queue record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo operations queue record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "operations-queue-012",
           "state": "queued",
           "reference": "TATTOO-BOD-0012",
-          "subject": "Aftercare Page — Evidence Package — Evidence Package",
+          "subject": "Aftercare Page — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo operations queue record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo operations queue record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "operations-queue-013",
           "state": "queued",
           "reference": "TATTOO-BOD-0013",
-          "subject": "Aftercare Page — Planning Cycle — Planning Cycle",
+          "subject": "Aftercare Page — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo operations queue record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo operations queue record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "operations-queue-014",
           "state": "queued",
           "reference": "TATTOO-BOD-0014",
-          "subject": "Aftercare Page — Performance Review — Performance Review",
+          "subject": "Aftercare Page — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo operations queue record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo operations queue record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "operations-queue-015",
           "state": "queued",
           "reference": "TATTOO-BOD-0015",
-          "subject": "Aftercare Page — Final Verification — Final Verification",
+          "subject": "Aftercare Page — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo operations queue record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo operations queue record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -584,151 +584,151 @@
           "id": "quality-review-001",
           "state": "pending",
           "reference": "TATTOO-BOD-0001",
-          "subject": "AI Editing — North Region — North Region",
+          "subject": "AI Editing — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo quality review record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo quality review record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "quality-review-002",
           "state": "pending",
           "reference": "TATTOO-BOD-0002",
-          "subject": "AI Editing — Enterprise Account — Enterprise Account",
+          "subject": "AI Editing — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo quality review record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo quality review record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "quality-review-003",
           "state": "pending",
           "reference": "TATTOO-BOD-0003",
-          "subject": "AI Editing — Quarterly Cycle — Quarterly Cycle",
+          "subject": "AI Editing — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo quality review record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo quality review record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "quality-review-004",
           "state": "pending",
           "reference": "TATTOO-BOD-0004",
-          "subject": "AI Editing — Priority Queue — Priority Queue",
+          "subject": "AI Editing — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo quality review record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo quality review record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "quality-review-005",
           "state": "pending",
           "reference": "TATTOO-BOD-0005",
-          "subject": "AI Editing — Operations Review — Operations Review",
+          "subject": "AI Editing — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo quality review record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo quality review record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "quality-review-006",
           "state": "pending",
           "reference": "TATTOO-BOD-0006",
-          "subject": "AI Editing — Customer Request — Customer Request",
+          "subject": "AI Editing — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo quality review record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo quality review record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "quality-review-007",
           "state": "pending",
           "reference": "TATTOO-BOD-0007",
-          "subject": "AI Editing — Compliance Check — Compliance Check",
+          "subject": "AI Editing — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo quality review record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo quality review record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "quality-review-008",
           "state": "pending",
           "reference": "TATTOO-BOD-0008",
-          "subject": "AI Editing — Service Window — Service Window",
+          "subject": "AI Editing — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo quality review record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo quality review record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "quality-review-009",
           "state": "pending",
           "reference": "TATTOO-BOD-0009",
-          "subject": "AI Editing — Quality Sample — Quality Sample",
+          "subject": "AI Editing — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo quality review record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo quality review record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "quality-review-010",
           "state": "pending",
           "reference": "TATTOO-BOD-0010",
-          "subject": "AI Editing — Management Review — Management Review",
+          "subject": "AI Editing — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo quality review record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo quality review record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "quality-review-011",
           "state": "pending",
           "reference": "TATTOO-BOD-0011",
-          "subject": "AI Editing — Exception Follow-up — Exception Follow-up",
+          "subject": "AI Editing — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo quality review record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo quality review record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "quality-review-012",
           "state": "pending",
           "reference": "TATTOO-BOD-0012",
-          "subject": "AI Editing — Evidence Package — Evidence Package",
+          "subject": "AI Editing — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo quality review record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo quality review record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "quality-review-013",
           "state": "pending",
           "reference": "TATTOO-BOD-0013",
-          "subject": "AI Editing — Planning Cycle — Planning Cycle",
+          "subject": "AI Editing — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo quality review record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo quality review record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "quality-review-014",
           "state": "pending",
           "reference": "TATTOO-BOD-0014",
-          "subject": "AI Editing — Performance Review — Performance Review",
+          "subject": "AI Editing — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo quality review record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo quality review record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "quality-review-015",
           "state": "pending",
           "reference": "TATTOO-BOD-0015",
-          "subject": "AI Editing — Final Verification — Final Verification",
+          "subject": "AI Editing — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo quality review record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo quality review record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -827,151 +827,151 @@
           "id": "risk-assessment-001",
           "state": "identified",
           "reference": "TATTOO-BOD-0001",
-          "subject": "AI Score — North Region — North Region",
+          "subject": "AI Score — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo risk assessment record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo risk assessment record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "risk-assessment-002",
           "state": "identified",
           "reference": "TATTOO-BOD-0002",
-          "subject": "AI Score — Enterprise Account — Enterprise Account",
+          "subject": "AI Score — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo risk assessment record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo risk assessment record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "risk-assessment-003",
           "state": "identified",
           "reference": "TATTOO-BOD-0003",
-          "subject": "AI Score — Quarterly Cycle — Quarterly Cycle",
+          "subject": "AI Score — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo risk assessment record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo risk assessment record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "risk-assessment-004",
           "state": "identified",
           "reference": "TATTOO-BOD-0004",
-          "subject": "AI Score — Priority Queue — Priority Queue",
+          "subject": "AI Score — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo risk assessment record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo risk assessment record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "risk-assessment-005",
           "state": "identified",
           "reference": "TATTOO-BOD-0005",
-          "subject": "AI Score — Operations Review — Operations Review",
+          "subject": "AI Score — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo risk assessment record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo risk assessment record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "risk-assessment-006",
           "state": "identified",
           "reference": "TATTOO-BOD-0006",
-          "subject": "AI Score — Customer Request — Customer Request",
+          "subject": "AI Score — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo risk assessment record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo risk assessment record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "risk-assessment-007",
           "state": "identified",
           "reference": "TATTOO-BOD-0007",
-          "subject": "AI Score — Compliance Check — Compliance Check",
+          "subject": "AI Score — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo risk assessment record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo risk assessment record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "risk-assessment-008",
           "state": "identified",
           "reference": "TATTOO-BOD-0008",
-          "subject": "AI Score — Service Window — Service Window",
+          "subject": "AI Score — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo risk assessment record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo risk assessment record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "risk-assessment-009",
           "state": "identified",
           "reference": "TATTOO-BOD-0009",
-          "subject": "AI Score — Quality Sample — Quality Sample",
+          "subject": "AI Score — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo risk assessment record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo risk assessment record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "risk-assessment-010",
           "state": "identified",
           "reference": "TATTOO-BOD-0010",
-          "subject": "AI Score — Management Review — Management Review",
+          "subject": "AI Score — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo risk assessment record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo risk assessment record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "risk-assessment-011",
           "state": "identified",
           "reference": "TATTOO-BOD-0011",
-          "subject": "AI Score — Exception Follow-up — Exception Follow-up",
+          "subject": "AI Score — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo risk assessment record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo risk assessment record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "risk-assessment-012",
           "state": "identified",
           "reference": "TATTOO-BOD-0012",
-          "subject": "AI Score — Evidence Package — Evidence Package",
+          "subject": "AI Score — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo risk assessment record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo risk assessment record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "risk-assessment-013",
           "state": "identified",
           "reference": "TATTOO-BOD-0013",
-          "subject": "AI Score — Planning Cycle — Planning Cycle",
+          "subject": "AI Score — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo risk assessment record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo risk assessment record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "risk-assessment-014",
           "state": "identified",
           "reference": "TATTOO-BOD-0014",
-          "subject": "AI Score — Performance Review — Performance Review",
+          "subject": "AI Score — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo risk assessment record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo risk assessment record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "risk-assessment-015",
           "state": "identified",
           "reference": "TATTOO-BOD-0015",
-          "subject": "AI Score — Final Verification — Final Verification",
+          "subject": "AI Score — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo risk assessment record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo risk assessment record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1069,151 +1069,151 @@
           "id": "evidence-management-001",
           "state": "requested",
           "reference": "TATTOO-BOD-0001",
-          "subject": "Analyze Photo — North Region — North Region",
+          "subject": "Analyze Photo — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo evidence management record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo evidence management record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "evidence-management-002",
           "state": "requested",
           "reference": "TATTOO-BOD-0002",
-          "subject": "Analyze Photo — Enterprise Account — Enterprise Account",
+          "subject": "Analyze Photo — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo evidence management record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo evidence management record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "evidence-management-003",
           "state": "requested",
           "reference": "TATTOO-BOD-0003",
-          "subject": "Analyze Photo — Quarterly Cycle — Quarterly Cycle",
+          "subject": "Analyze Photo — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo evidence management record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo evidence management record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "evidence-management-004",
           "state": "requested",
           "reference": "TATTOO-BOD-0004",
-          "subject": "Analyze Photo — Priority Queue — Priority Queue",
+          "subject": "Analyze Photo — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo evidence management record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo evidence management record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "evidence-management-005",
           "state": "requested",
           "reference": "TATTOO-BOD-0005",
-          "subject": "Analyze Photo — Operations Review — Operations Review",
+          "subject": "Analyze Photo — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo evidence management record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo evidence management record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "evidence-management-006",
           "state": "requested",
           "reference": "TATTOO-BOD-0006",
-          "subject": "Analyze Photo — Customer Request — Customer Request",
+          "subject": "Analyze Photo — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo evidence management record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo evidence management record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "evidence-management-007",
           "state": "requested",
           "reference": "TATTOO-BOD-0007",
-          "subject": "Analyze Photo — Compliance Check — Compliance Check",
+          "subject": "Analyze Photo — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo evidence management record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo evidence management record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "evidence-management-008",
           "state": "requested",
           "reference": "TATTOO-BOD-0008",
-          "subject": "Analyze Photo — Service Window — Service Window",
+          "subject": "Analyze Photo — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo evidence management record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo evidence management record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "evidence-management-009",
           "state": "requested",
           "reference": "TATTOO-BOD-0009",
-          "subject": "Analyze Photo — Quality Sample — Quality Sample",
+          "subject": "Analyze Photo — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo evidence management record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo evidence management record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "evidence-management-010",
           "state": "requested",
           "reference": "TATTOO-BOD-0010",
-          "subject": "Analyze Photo — Management Review — Management Review",
+          "subject": "Analyze Photo — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo evidence management record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo evidence management record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "evidence-management-011",
           "state": "requested",
           "reference": "TATTOO-BOD-0011",
-          "subject": "Analyze Photo — Exception Follow-up — Exception Follow-up",
+          "subject": "Analyze Photo — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo evidence management record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo evidence management record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "evidence-management-012",
           "state": "requested",
           "reference": "TATTOO-BOD-0012",
-          "subject": "Analyze Photo — Evidence Package — Evidence Package",
+          "subject": "Analyze Photo — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo evidence management record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo evidence management record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "evidence-management-013",
           "state": "requested",
           "reference": "TATTOO-BOD-0013",
-          "subject": "Analyze Photo — Planning Cycle — Planning Cycle",
+          "subject": "Analyze Photo — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo evidence management record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo evidence management record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "evidence-management-014",
           "state": "requested",
           "reference": "TATTOO-BOD-0014",
-          "subject": "Analyze Photo — Performance Review — Performance Review",
+          "subject": "Analyze Photo — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo evidence management record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo evidence management record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "evidence-management-015",
           "state": "requested",
           "reference": "TATTOO-BOD-0015",
-          "subject": "Analyze Photo — Final Verification — Final Verification",
+          "subject": "Analyze Photo — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo evidence management record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo evidence management record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1312,151 +1312,151 @@
           "id": "exception-resolution-001",
           "state": "open",
           "reference": "TATTOO-BOD-0001",
-          "subject": "Analyze Photo Upload — North Region — North Region",
+          "subject": "Analyze Photo Upload — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo exception resolution record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo exception resolution record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "exception-resolution-002",
           "state": "open",
           "reference": "TATTOO-BOD-0002",
-          "subject": "Analyze Photo Upload — Enterprise Account — Enterprise Account",
+          "subject": "Analyze Photo Upload — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo exception resolution record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo exception resolution record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "exception-resolution-003",
           "state": "open",
           "reference": "TATTOO-BOD-0003",
-          "subject": "Analyze Photo Upload — Quarterly Cycle — Quarterly Cycle",
+          "subject": "Analyze Photo Upload — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo exception resolution record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo exception resolution record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "exception-resolution-004",
           "state": "open",
           "reference": "TATTOO-BOD-0004",
-          "subject": "Analyze Photo Upload — Priority Queue — Priority Queue",
+          "subject": "Analyze Photo Upload — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo exception resolution record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo exception resolution record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "exception-resolution-005",
           "state": "open",
           "reference": "TATTOO-BOD-0005",
-          "subject": "Analyze Photo Upload — Operations Review — Operations Review",
+          "subject": "Analyze Photo Upload — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo exception resolution record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo exception resolution record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "exception-resolution-006",
           "state": "open",
           "reference": "TATTOO-BOD-0006",
-          "subject": "Analyze Photo Upload — Customer Request — Customer Request",
+          "subject": "Analyze Photo Upload — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo exception resolution record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo exception resolution record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "exception-resolution-007",
           "state": "open",
           "reference": "TATTOO-BOD-0007",
-          "subject": "Analyze Photo Upload — Compliance Check — Compliance Check",
+          "subject": "Analyze Photo Upload — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo exception resolution record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo exception resolution record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "exception-resolution-008",
           "state": "open",
           "reference": "TATTOO-BOD-0008",
-          "subject": "Analyze Photo Upload — Service Window — Service Window",
+          "subject": "Analyze Photo Upload — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo exception resolution record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo exception resolution record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "exception-resolution-009",
           "state": "open",
           "reference": "TATTOO-BOD-0009",
-          "subject": "Analyze Photo Upload — Quality Sample — Quality Sample",
+          "subject": "Analyze Photo Upload — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo exception resolution record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo exception resolution record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "exception-resolution-010",
           "state": "open",
           "reference": "TATTOO-BOD-0010",
-          "subject": "Analyze Photo Upload — Management Review — Management Review",
+          "subject": "Analyze Photo Upload — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo exception resolution record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo exception resolution record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "exception-resolution-011",
           "state": "open",
           "reference": "TATTOO-BOD-0011",
-          "subject": "Analyze Photo Upload — Exception Follow-up — Exception Follow-up",
+          "subject": "Analyze Photo Upload — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo exception resolution record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo exception resolution record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "exception-resolution-012",
           "state": "open",
           "reference": "TATTOO-BOD-0012",
-          "subject": "Analyze Photo Upload — Evidence Package — Evidence Package",
+          "subject": "Analyze Photo Upload — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo exception resolution record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo exception resolution record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "exception-resolution-013",
           "state": "open",
           "reference": "TATTOO-BOD-0013",
-          "subject": "Analyze Photo Upload — Planning Cycle — Planning Cycle",
+          "subject": "Analyze Photo Upload — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo exception resolution record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo exception resolution record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "exception-resolution-014",
           "state": "open",
           "reference": "TATTOO-BOD-0014",
-          "subject": "Analyze Photo Upload — Performance Review — Performance Review",
+          "subject": "Analyze Photo Upload — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo exception resolution record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo exception resolution record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "exception-resolution-015",
           "state": "open",
           "reference": "TATTOO-BOD-0015",
-          "subject": "Analyze Photo Upload — Final Verification — Final Verification",
+          "subject": "Analyze Photo Upload — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo exception resolution record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo exception resolution record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1555,151 +1555,151 @@
           "id": "approval-control-001",
           "state": "prepared",
           "reference": "TATTOO-BOD-0001",
-          "subject": "Artist Id — North Region — North Region",
+          "subject": "Artist Id — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo approval control record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo approval control record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "approval-control-002",
           "state": "prepared",
           "reference": "TATTOO-BOD-0002",
-          "subject": "Artist Id — Enterprise Account — Enterprise Account",
+          "subject": "Artist Id — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo approval control record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo approval control record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "approval-control-003",
           "state": "prepared",
           "reference": "TATTOO-BOD-0003",
-          "subject": "Artist Id — Quarterly Cycle — Quarterly Cycle",
+          "subject": "Artist Id — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo approval control record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo approval control record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "approval-control-004",
           "state": "prepared",
           "reference": "TATTOO-BOD-0004",
-          "subject": "Artist Id — Priority Queue — Priority Queue",
+          "subject": "Artist Id — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo approval control record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo approval control record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "approval-control-005",
           "state": "prepared",
           "reference": "TATTOO-BOD-0005",
-          "subject": "Artist Id — Operations Review — Operations Review",
+          "subject": "Artist Id — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo approval control record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo approval control record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "approval-control-006",
           "state": "prepared",
           "reference": "TATTOO-BOD-0006",
-          "subject": "Artist Id — Customer Request — Customer Request",
+          "subject": "Artist Id — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo approval control record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo approval control record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "approval-control-007",
           "state": "prepared",
           "reference": "TATTOO-BOD-0007",
-          "subject": "Artist Id — Compliance Check — Compliance Check",
+          "subject": "Artist Id — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo approval control record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo approval control record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "approval-control-008",
           "state": "prepared",
           "reference": "TATTOO-BOD-0008",
-          "subject": "Artist Id — Service Window — Service Window",
+          "subject": "Artist Id — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo approval control record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo approval control record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "approval-control-009",
           "state": "prepared",
           "reference": "TATTOO-BOD-0009",
-          "subject": "Artist Id — Quality Sample — Quality Sample",
+          "subject": "Artist Id — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo approval control record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo approval control record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "approval-control-010",
           "state": "prepared",
           "reference": "TATTOO-BOD-0010",
-          "subject": "Artist Id — Management Review — Management Review",
+          "subject": "Artist Id — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo approval control record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo approval control record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "approval-control-011",
           "state": "prepared",
           "reference": "TATTOO-BOD-0011",
-          "subject": "Artist Id — Exception Follow-up — Exception Follow-up",
+          "subject": "Artist Id — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo approval control record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo approval control record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "approval-control-012",
           "state": "prepared",
           "reference": "TATTOO-BOD-0012",
-          "subject": "Artist Id — Evidence Package — Evidence Package",
+          "subject": "Artist Id — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo approval control record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo approval control record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "approval-control-013",
           "state": "prepared",
           "reference": "TATTOO-BOD-0013",
-          "subject": "Artist Id — Planning Cycle — Planning Cycle",
+          "subject": "Artist Id — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo approval control record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo approval control record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "approval-control-014",
           "state": "prepared",
           "reference": "TATTOO-BOD-0014",
-          "subject": "Artist Id — Performance Review — Performance Review",
+          "subject": "Artist Id — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo approval control record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo approval control record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "approval-control-015",
           "state": "prepared",
           "reference": "TATTOO-BOD-0015",
-          "subject": "Artist Id — Final Verification — Final Verification",
+          "subject": "Artist Id — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo approval control record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo approval control record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     },
@@ -1798,151 +1798,151 @@
           "id": "performance-reporting-001",
           "state": "requested",
           "reference": "TATTOO-BOD-0001",
-          "subject": "Artist Performance Page — North Region — North Region",
+          "subject": "Artist Performance Page — North Region — North Region — North Region — North Region — North Region",
           "owner": "Avery Morgan",
           "priority": "Low",
           "dueDate": "2026-08-01",
-          "notes": "Demo performance reporting record for north region; verify evidence and next action before completion. — North Region"
+          "notes": "Demo performance reporting record for north region; verify evidence and next action before completion. — North Region — North Region — North Region — North Region"
         },
         {
           "id": "performance-reporting-002",
           "state": "requested",
           "reference": "TATTOO-BOD-0002",
-          "subject": "Artist Performance Page — Enterprise Account — Enterprise Account",
+          "subject": "Artist Performance Page — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account",
           "owner": "Jordan Lee",
           "priority": "Medium",
-          "dueDate": "2026-08-04",
-          "notes": "Demo performance reporting record for enterprise account; verify evidence and next action before completion. — Enterprise Account"
+          "dueDate": "2026-08-07",
+          "notes": "Demo performance reporting record for enterprise account; verify evidence and next action before completion. — Enterprise Account — Enterprise Account — Enterprise Account — Enterprise Account"
         },
         {
           "id": "performance-reporting-003",
           "state": "requested",
           "reference": "TATTOO-BOD-0003",
-          "subject": "Artist Performance Page — Quarterly Cycle — Quarterly Cycle",
+          "subject": "Artist Performance Page — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle",
           "owner": "Taylor Brooks",
           "priority": "High",
-          "dueDate": "2026-08-07",
-          "notes": "Demo performance reporting record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle"
+          "dueDate": "2026-08-13",
+          "notes": "Demo performance reporting record for quarterly cycle; verify evidence and next action before completion. — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle — Quarterly Cycle"
         },
         {
           "id": "performance-reporting-004",
           "state": "requested",
           "reference": "TATTOO-BOD-0004",
-          "subject": "Artist Performance Page — Priority Queue — Priority Queue",
+          "subject": "Artist Performance Page — Priority Queue — Priority Queue — Priority Queue — Priority Queue — Priority Queue",
           "owner": "Morgan Chen",
           "priority": "Critical",
-          "dueDate": "2026-08-10",
-          "notes": "Demo performance reporting record for priority queue; verify evidence and next action before completion. — Priority Queue"
+          "dueDate": "2026-08-19",
+          "notes": "Demo performance reporting record for priority queue; verify evidence and next action before completion. — Priority Queue — Priority Queue — Priority Queue — Priority Queue"
         },
         {
           "id": "performance-reporting-005",
           "state": "requested",
           "reference": "TATTOO-BOD-0005",
-          "subject": "Artist Performance Page — Operations Review — Operations Review",
+          "subject": "Artist Performance Page — Operations Review — Operations Review — Operations Review — Operations Review — Operations Review",
           "owner": "Riley Patel",
           "priority": "Low",
-          "dueDate": "2026-08-13",
-          "notes": "Demo performance reporting record for operations review; verify evidence and next action before completion. — Operations Review"
+          "dueDate": "2026-08-25",
+          "notes": "Demo performance reporting record for operations review; verify evidence and next action before completion. — Operations Review — Operations Review — Operations Review — Operations Review"
         },
         {
           "id": "performance-reporting-006",
           "state": "requested",
           "reference": "TATTOO-BOD-0006",
-          "subject": "Artist Performance Page — Customer Request — Customer Request",
+          "subject": "Artist Performance Page — Customer Request — Customer Request — Customer Request — Customer Request — Customer Request",
           "owner": "Casey Nguyen",
           "priority": "Medium",
-          "dueDate": "2026-08-16",
-          "notes": "Demo performance reporting record for customer request; verify evidence and next action before completion. — Customer Request"
+          "dueDate": "2026-08-31",
+          "notes": "Demo performance reporting record for customer request; verify evidence and next action before completion. — Customer Request — Customer Request — Customer Request — Customer Request"
         },
         {
           "id": "performance-reporting-007",
           "state": "requested",
           "reference": "TATTOO-BOD-0007",
-          "subject": "Artist Performance Page — Compliance Check — Compliance Check",
+          "subject": "Artist Performance Page — Compliance Check — Compliance Check — Compliance Check — Compliance Check — Compliance Check",
           "owner": "Cameron Diaz",
           "priority": "High",
-          "dueDate": "2026-08-19",
-          "notes": "Demo performance reporting record for compliance check; verify evidence and next action before completion. — Compliance Check"
+          "dueDate": "2026-09-06",
+          "notes": "Demo performance reporting record for compliance check; verify evidence and next action before completion. — Compliance Check — Compliance Check — Compliance Check — Compliance Check"
         },
         {
           "id": "performance-reporting-008",
           "state": "requested",
           "reference": "TATTOO-BOD-0008",
-          "subject": "Artist Performance Page — Service Window — Service Window",
+          "subject": "Artist Performance Page — Service Window — Service Window — Service Window — Service Window — Service Window",
           "owner": "Drew Wilson",
           "priority": "Critical",
-          "dueDate": "2026-08-22",
-          "notes": "Demo performance reporting record for service window; verify evidence and next action before completion. — Service Window"
+          "dueDate": "2026-09-12",
+          "notes": "Demo performance reporting record for service window; verify evidence and next action before completion. — Service Window — Service Window — Service Window — Service Window"
         },
         {
           "id": "performance-reporting-009",
           "state": "requested",
           "reference": "TATTOO-BOD-0009",
-          "subject": "Artist Performance Page — Quality Sample — Quality Sample",
+          "subject": "Artist Performance Page — Quality Sample — Quality Sample — Quality Sample — Quality Sample — Quality Sample",
           "owner": "Emerson Clark",
           "priority": "Low",
-          "dueDate": "2026-08-25",
-          "notes": "Demo performance reporting record for quality sample; verify evidence and next action before completion. — Quality Sample"
+          "dueDate": "2026-09-18",
+          "notes": "Demo performance reporting record for quality sample; verify evidence and next action before completion. — Quality Sample — Quality Sample — Quality Sample — Quality Sample"
         },
         {
           "id": "performance-reporting-010",
           "state": "requested",
           "reference": "TATTOO-BOD-0010",
-          "subject": "Artist Performance Page — Management Review — Management Review",
+          "subject": "Artist Performance Page — Management Review — Management Review — Management Review — Management Review — Management Review",
           "owner": "Hayden Kim",
           "priority": "Medium",
-          "dueDate": "2026-08-28",
-          "notes": "Demo performance reporting record for management review; verify evidence and next action before completion. — Management Review"
+          "dueDate": "2026-09-24",
+          "notes": "Demo performance reporting record for management review; verify evidence and next action before completion. — Management Review — Management Review — Management Review — Management Review"
         },
         {
           "id": "performance-reporting-011",
           "state": "requested",
           "reference": "TATTOO-BOD-0011",
-          "subject": "Artist Performance Page — Exception Follow-up — Exception Follow-up",
+          "subject": "Artist Performance Page — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up",
           "owner": "Jamie Rivera",
           "priority": "High",
-          "dueDate": "2026-08-31",
-          "notes": "Demo performance reporting record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up"
+          "dueDate": "2026-09-30",
+          "notes": "Demo performance reporting record for exception follow-up; verify evidence and next action before completion. — Exception Follow-up — Exception Follow-up — Exception Follow-up — Exception Follow-up"
         },
         {
           "id": "performance-reporting-012",
           "state": "requested",
           "reference": "TATTOO-BOD-0012",
-          "subject": "Artist Performance Page — Evidence Package — Evidence Package",
+          "subject": "Artist Performance Page — Evidence Package — Evidence Package — Evidence Package — Evidence Package — Evidence Package",
           "owner": "Kai Thompson",
           "priority": "Critical",
-          "dueDate": "2026-09-03",
-          "notes": "Demo performance reporting record for evidence package; verify evidence and next action before completion. — Evidence Package"
+          "dueDate": "2026-10-06",
+          "notes": "Demo performance reporting record for evidence package; verify evidence and next action before completion. — Evidence Package — Evidence Package — Evidence Package — Evidence Package"
         },
         {
           "id": "performance-reporting-013",
           "state": "requested",
           "reference": "TATTOO-BOD-0013",
-          "subject": "Artist Performance Page — Planning Cycle — Planning Cycle",
+          "subject": "Artist Performance Page — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle",
           "owner": "Logan Shah",
           "priority": "Low",
-          "dueDate": "2026-09-06",
-          "notes": "Demo performance reporting record for planning cycle; verify evidence and next action before completion. — Planning Cycle"
+          "dueDate": "2026-10-12",
+          "notes": "Demo performance reporting record for planning cycle; verify evidence and next action before completion. — Planning Cycle — Planning Cycle — Planning Cycle — Planning Cycle"
         },
         {
           "id": "performance-reporting-014",
           "state": "requested",
           "reference": "TATTOO-BOD-0014",
-          "subject": "Artist Performance Page — Performance Review — Performance Review",
+          "subject": "Artist Performance Page — Performance Review — Performance Review — Performance Review — Performance Review — Performance Review",
           "owner": "Parker Evans",
           "priority": "Medium",
-          "dueDate": "2026-09-09",
-          "notes": "Demo performance reporting record for performance review; verify evidence and next action before completion. — Performance Review"
+          "dueDate": "2026-10-18",
+          "notes": "Demo performance reporting record for performance review; verify evidence and next action before completion. — Performance Review — Performance Review — Performance Review — Performance Review"
         },
         {
           "id": "performance-reporting-015",
           "state": "requested",
           "reference": "TATTOO-BOD-0015",
-          "subject": "Artist Performance Page — Final Verification — Final Verification",
+          "subject": "Artist Performance Page — Final Verification — Final Verification — Final Verification — Final Verification — Final Verification",
           "owner": "Quinn Murphy",
           "priority": "High",
-          "dueDate": "2026-09-12",
-          "notes": "Demo performance reporting record for final verification; verify evidence and next action before completion. — Final Verification"
+          "dueDate": "2026-10-24",
+          "notes": "Demo performance reporting record for final verification; verify evidence and next action before completion. — Final Verification — Final Verification — Final Verification — Final Verification"
         }
       ]
     }
