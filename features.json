@@ -50,42 +50,6 @@
     ]
   },
   {
-    "name": "Acknowledge",
-    "canonicalKey": "acknowledge",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/api/notifications/:id/acknowledge",
-      "/inventory-alerts/:id/acknowledge"
-    ],
-    "sourceProjects": [
-      "AIMartialArtDojoManager",
-      "AiECommerceAgent"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/personal-stylist",
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIMartialArtDojoManager",
-        "path": "backend/server.js:151",
-        "route": "/api/notifications/:id/acknowledge",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AiECommerceAgent",
-        "path": "backend/src/routes/index.js:1589",
-        "route": "/inventory-alerts/:id/acknowledge",
-        "originApp": "retail-commerce-consumer/personal-stylist"
-      }
-    ]
-  },
-  {
     "name": "Adoption Contract",
     "canonicalKey": "adoption contract",
     "aliases": [],
@@ -309,44 +273,6 @@
     ]
   },
   {
-    "name": "Appointments Page",
-    "canonicalKey": "appointments",
-    "aliases": [
-      "Appointments View"
-    ],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/Appointments/AppointmentsView",
-      "/AppointmentsPage"
-    ],
-    "sourceProjects": [
-      "AITattooBodyArtStudioManager",
-      "beautyhqio"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/local-service-directory",
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "beautyhqio",
-        "path": "BeautyHQ-iOS/BeautyHQ/Views/Appointments/AppointmentsView.swift",
-        "route": "/Appointments/AppointmentsView",
-        "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "client/src/pages/AppointmentsPage.js",
-        "route": "/AppointmentsPage",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
     "name": "Artist Id",
     "canonicalKey": "artist id",
     "aliases": [],
@@ -409,10 +335,10 @@
     ]
   },
   {
-    "name": "Artists",
+    "name": "Artists Page",
     "canonicalKey": "artist",
     "aliases": [
-      "Artists Page"
+      "Artists"
     ],
     "kinds": [
       "page"
@@ -508,7 +434,7 @@
   },
   {
     "name": "Attendance Lacks AI No Show Churn Prediction",
-    "canonicalKey": "ai attendance churn lacks no prediction show",
+    "canonicalKey": "ai attendance churn lack no prediction show",
     "aliases": [],
     "kinds": [
       "page"
@@ -653,45 +579,45 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/competitorPriceMonitor.js:63",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/cashlessIntegration.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/customerLtvPredictor.js:63",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/demandForecaster.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/logisticsAddressValidator.js:63",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/dynamicPricing.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/preferenceBandit.js:63",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/predictiveMaintenance.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/seasonalDemandForecast.js:63",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/routeOptimizer.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/unboxingOptimizer.js:63",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/theftDetection.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
@@ -737,45 +663,45 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/cashlessIntegration.js:63",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/competitorPriceMonitor.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/demandForecaster.js:63",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/customerLtvPredictor.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/dynamicPricing.js:63",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/logisticsAddressValidator.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/predictiveMaintenance.js:63",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/preferenceBandit.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/routeOptimizer.js:63",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/seasonalDemandForecast.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/theftDetection.js:63",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/unboxingOptimizer.js:63",
         "route": "/batch",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
@@ -842,17 +768,17 @@
     "evidence": [
       {
         "kind": "api",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "backend/routes/ai.js:59",
-        "route": "/behavior-analysis",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "api",
         "sourceProject": "AIPetHealthMonitor",
         "path": "backend/src/routes/ai.js:169",
         "route": "/behavior-analysis",
         "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "backend/routes/ai.js:59",
+        "route": "/behavior-analysis",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
   },
@@ -1044,6 +970,206 @@
     ]
   },
   {
+    "name": "Cases",
+    "canonicalKey": "case",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases"
+    ],
+    "sourceProjects": [
+      "AIAnimalShelterRescueManager",
+      "AIDaycareOperationsPlatform",
+      "AIFashionDesigner",
+      "AIMarketplaceBuilderPlatform",
+      "AIPetHealthMonitor",
+      "AIPhotographyBusinessManager",
+      "AIPressureWashingExteriorCleaning",
+      "AISalonSpaBookingOptimizer",
+      "AITattooBodyArtStudioManager",
+      "AIYouthSportsLeagueManager",
+      "AiECommerceAgent",
+      "AiRecipeMealPlanner"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/cemetery-memorial-park-manager",
+      "retail-commerce-consumer/commercial-cleaning-operations",
+      "retail-commerce-consumer/laundry-services",
+      "retail-commerce-consumer/marketplace-builder-platform",
+      "retail-commerce-consumer/personal-stylist",
+      "retail-commerce-consumer/pet-health-monitor",
+      "retail-commerce-consumer/pricing-optimizer",
+      "retail-commerce-consumer/recipe-meal-planner",
+      "retail-commerce-consumer/tattoo-body-art-studio-manager",
+      "retail-commerce-consumer/youth-sports-league-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPhotographyBusinessManager",
+        "path": "backend/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPhotographyBusinessManager",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDaycareOperationsPlatform",
+        "path": "server/routes/governedWorkflow.js:35",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDaycareOperationsPlatform",
+        "path": "server/routes/governedWorkflow.js:48",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "server/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPressureWashingExteriorCleaning",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPetHealthMonitor",
+        "path": "backend/src/routes/petCareWorkflow.js:10",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/pet-health-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "backend/routes/shelterWorkflow.js:11",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "backend/routes/shelterWorkflow.js:18",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIYouthSportsLeagueManager",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMarketplaceBuilderPlatform",
+        "path": "server/governance/routerFactory.js:68",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMarketplaceBuilderPlatform",
+        "path": "server/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/marketplace-builder-platform"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiECommerceAgent",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/personal-stylist"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFashionDesigner",
+        "path": "backend/governance/routerFactory.js:50",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIFashionDesigner",
+        "path": "backend/governance/routerFactory.js:60",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/pricing-optimizer"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiRecipeMealPlanner",
+        "path": "backend/governance/routerFactory.js:100",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AiRecipeMealPlanner",
+        "path": "backend/governance/routerFactory.js:84",
+        "route": "/cases",
+        "originApp": "retail-commerce-consumer/recipe-meal-planner"
+      }
+    ]
+  },
+  {
     "name": "Cf Demand Forecasting To Optimize Artist Scheduling For",
     "canonicalKey": "artist cf demand for forecasting optimize scheduling to",
     "aliases": [],
@@ -1175,7 +1301,7 @@
   },
   {
     "name": "Cf Infection Risk Assessment Flagging High Risk Procedures For Extra",
-    "canonicalKey": "assessment cf extra flagging for high infection procedures risk",
+    "canonicalKey": "assessment cf extra flagging for high infection procedure risk",
     "aliases": [],
     "kinds": [
       "page"
@@ -1631,62 +1757,6 @@
     ]
   },
   {
-    "name": "Clients Page",
-    "canonicalKey": "clients",
-    "aliases": [
-      "Clients View"
-    ],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/Clients/ClientsView",
-      "/ClientsPage"
-    ],
-    "sourceProjects": [
-      "AICommercialCleaningOperations",
-      "AISalonSpaBookingOptimizer",
-      "AITattooBodyArtStudioManager",
-      "beautyhqio"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/laundry-services",
-      "retail-commerce-consumer/local-service-directory",
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AISalonSpaBookingOptimizer",
-        "path": "client/src/pages/ClientsPage.js",
-        "route": "/ClientsPage",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/pages/ClientsPage.js",
-        "route": "/ClientsPage",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "beautyhqio",
-        "path": "BeautyHQ-iOS/BeautyHQ/Views/Clients/ClientsView.swift",
-        "route": "/Clients/ClientsView",
-        "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "client/src/pages/ClientsPage.js",
-        "route": "/ClientsPage",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
     "name": "Coaching",
     "canonicalKey": "coaching",
     "aliases": [],
@@ -1708,32 +1778,6 @@
         "sourceProject": "AITattooBodyArtStudioManager",
         "path": "server/routes/performance.js:120",
         "route": "/:artist_id/coaching",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
-    "name": "Commissions Page",
-    "canonicalKey": "commissions",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/CommissionsPage"
-    ],
-    "sourceProjects": [
-      "AITattooBodyArtStudioManager"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "client/src/pages/CommissionsPage.js",
-        "route": "/CommissionsPage",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -1877,10 +1921,10 @@
     ]
   },
   {
-    "name": "Consultations",
+    "name": "Consultations Page",
     "canonicalKey": "consultation",
     "aliases": [
-      "Consultations Page"
+      "Consultations"
     ],
     "kinds": [
       "page"
@@ -1908,41 +1952,6 @@
         "sourceProject": "AITattooBodyArtStudioManager",
         "path": "client/src/pages/ConsultationsPage.js",
         "route": "/ConsultationsPage",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
-    "name": "Contracts Page",
-    "canonicalKey": "contracts",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/ContractsPage"
-    ],
-    "sourceProjects": [
-      "AIAnimalShelterRescueManager",
-      "AICommercialCleaningOperations"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/commercial-cleaning-operations",
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AICommercialCleaningOperations",
-        "path": "frontend/src/pages/ContractsPage.js",
-        "route": "/ContractsPage",
-        "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/pages/ContractsPage.jsx",
-        "route": "/ContractsPage",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -2214,7 +2223,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:145",
+        "path": "server/routes/ai.js:135",
         "route": "/customize-consent",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -2256,32 +2265,6 @@
     ]
   },
   {
-    "name": "Donations Page",
-    "canonicalKey": "donations",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/DonationsPage"
-    ],
-    "sourceProjects": [
-      "AIAnimalShelterRescueManager"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/pages/DonationsPage.jsx",
-        "route": "/DonationsPage",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
     "name": "Draft Message",
     "canonicalKey": "draft message",
     "aliases": [],
@@ -2301,7 +2284,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:313",
+        "path": "server/routes/ai.js:303",
         "route": "/draft-message",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -2329,6 +2312,32 @@
         "sourceProject": "AIMartialArtDojoManager",
         "path": "backend/routes/ai.js:534",
         "route": "/dropout-risk",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Enqueue",
+    "canonicalKey": "enqueue",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/integrations/:provider/enqueue"
+    ],
+    "sourceProjects": [
+      "AIAnimalShelterRescueManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "backend/routes/shelterWorkflow.js:84",
+        "route": "/integrations/:provider/enqueue",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -2412,43 +2421,8 @@
     ]
   },
   {
-    "name": "Events Page",
-    "canonicalKey": "events",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/EventsPage"
-    ],
-    "sourceProjects": [
-      "AIAnimalShelterRescueManager",
-      "AISkiResortOperationsManager"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/funeral-home-operations-manager",
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/pages/EventsPage.jsx",
-        "route": "/EventsPage",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AISkiResortOperationsManager",
-        "path": "frontend/src/pages/EventsPage.js",
-        "route": "/EventsPage",
-        "originApp": "retail-commerce-consumer/funeral-home-operations-manager"
-      }
-    ]
-  },
-  {
     "name": "Expenses By Category",
-    "canonicalKey": "by category expenses",
+    "canonicalKey": "by category expense",
     "aliases": [],
     "kinds": [
       "api"
@@ -2745,6 +2719,32 @@
     ]
   },
   {
+    "name": "Gap Adopter Matching AI Scoring Compatibility",
+    "canonicalKey": "adopter ai compatibility gap matching scoring",
+    "aliases": [],
+    "kinds": [
+      "page"
+    ],
+    "routes": [
+      "/GapAdopterMatchingAiScoringCompatibility"
+    ],
+    "sourceProjects": [
+      "AIAnimalShelterRescueManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "frontend/src/pages/GapAdopterMatchingAiScoringCompatibility.jsx",
+        "route": "/GapAdopterMatchingAiScoringCompatibility",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Gap AI Breed Identification Photo",
     "canonicalKey": "ai breed gap identification photo",
     "aliases": [],
@@ -2823,34 +2823,8 @@
     ]
   },
   {
-    "name": "Gap Adopter Matching AI Scoring Compatibility",
-    "canonicalKey": "adopter ai compatibility gap matching scoring",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/GapAdopterMatchingAiScoringCompatibility"
-    ],
-    "sourceProjects": [
-      "AIAnimalShelterRescueManager"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/pages/GapAdopterMatchingAiScoringCompatibility.jsx",
-        "route": "/GapAdopterMatchingAiScoringCompatibility",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
     "name": "Gap Attendance Lacks AI No Show Churn Prediction",
-    "canonicalKey": "ai attendance churn gap lacks no prediction show",
+    "canonicalKey": "ai attendance churn gap lack no prediction show",
     "aliases": [],
     "kinds": [
       "page"
@@ -2902,7 +2876,7 @@
   },
   {
     "name": "Gap Limited Mobile App For Students Teachers",
-    "canonicalKey": "for gap limited mobile students teacher",
+    "canonicalKey": "for gap limited mobile student teacher",
     "aliases": [],
     "kinds": [
       "page"
@@ -2980,7 +2954,7 @@
   },
   {
     "name": "Gap Music Videos Photos Lack AI Curation Suggestion Endpoints",
-    "canonicalKey": "ai curation endpoint gap lack music photos suggestion videos",
+    "canonicalKey": "ai curation endpoint gap lack music photo suggestion video",
     "aliases": [],
     "kinds": [
       "page"
@@ -3210,7 +3184,7 @@
   },
   {
     "name": "Gap No Integrations With Payment Processing Square Stripe",
-    "canonicalKey": "gap integrations no payment processing square stripe with",
+    "canonicalKey": "gap integration no payment processing square stripe with",
     "aliases": [],
     "kinds": [
       "page"
@@ -3304,7 +3278,7 @@
   },
   {
     "name": "Gap No Parent Portal For Attendance Grades Messaging",
-    "canonicalKey": "attendance for gap grades messaging no parent portal",
+    "canonicalKey": "attendance for gap grade messaging no parent portal",
     "aliases": [],
     "kinds": [
       "page"
@@ -3424,7 +3398,7 @@
   },
   {
     "name": "Gap No Webhooks Or Notifications",
-    "canonicalKey": "gap no notification or webhooks",
+    "canonicalKey": "gap no notification or webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -3474,7 +3448,7 @@
   },
   {
     "name": "Gap Notifications Subsystem",
-    "canonicalKey": "gap notifications subsystem",
+    "canonicalKey": "gap notification subsystem",
     "aliases": [],
     "kinds": [
       "page"
@@ -3622,7 +3596,7 @@
   },
   {
     "name": "Gap Schedules Competitions Recitals Lack AI Endpoints For Schedu",
-    "canonicalKey": "ai competitions endpoints for gap lack recitals schedu schedules",
+    "canonicalKey": "ai competition endpoint for gap lack recital schedu schedule",
     "aliases": [],
     "kinds": [
       "page"
@@ -3718,7 +3692,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:108",
+        "path": "server/routes/ai.js:98",
         "route": "/generate-design",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -3751,10 +3725,10 @@
     ]
   },
   {
-    "name": "Gifts",
+    "name": "Gifts Page",
     "canonicalKey": "gift",
     "aliases": [
-      "Gifts Page"
+      "Gifts"
     ],
     "kinds": [
       "page"
@@ -3832,7 +3806,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:339",
+        "path": "server/routes/ai.js:329",
         "route": "/healing-check",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -3858,7 +3832,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:540",
+        "path": "server/routes/ai.js:530",
         "route": "/healing-outcome",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -3884,7 +3858,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:630",
+        "path": "server/routes/ai.js:620",
         "route": "/healing-outcome-prediction",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -3936,7 +3910,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:585",
+        "path": "server/routes/ai.js:575",
         "route": "/infection-risk",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -3962,7 +3936,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:666",
+        "path": "server/routes/ai.js:656",
         "route": "/infection-risk-assessment",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -4040,50 +4014,50 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/competitorPriceMonitor.js:94",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/cashlessIntegration.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/customerLtvPredictor.js:94",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/demandForecaster.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/logisticsAddressValidator.js:94",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/dynamicPricing.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/preferenceBandit.js:94",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/predictiveMaintenance.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/seasonalDemandForecast.js:94",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/routeOptimizer.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "api",
-        "sourceProject": "AISubscriptionBoxCurator",
-        "path": "backend/src/routes/unboxingOptimizer.js:94",
+        "sourceProject": "AIVendingMachineNetworkManager",
+        "path": "backend/src/routes/theftDetection.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "page",
         "sourceProject": "pos",
-        "path": "src/routes/system.ts:30",
+        "path": "src/routes/system.ts:36",
         "route": "/info",
         "originApp": "retail-commerce-consumer/inventory-forecasting"
       },
@@ -4131,45 +4105,45 @@
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/cashlessIntegration.js:94",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/competitorPriceMonitor.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/demandForecaster.js:94",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/customerLtvPredictor.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/dynamicPricing.js:94",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/logisticsAddressValidator.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/predictiveMaintenance.js:94",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/preferenceBandit.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/routeOptimizer.js:94",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/seasonalDemandForecast.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
-        "sourceProject": "AIVendingMachineNetworkManager",
-        "path": "backend/src/routes/theftDetection.js:94",
+        "sourceProject": "AISubscriptionBoxCurator",
+        "path": "backend/src/routes/unboxingOptimizer.js:94",
         "route": "/info",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
@@ -4430,7 +4404,7 @@
   },
   {
     "name": "Limited Mobile App For Students Teachers",
-    "canonicalKey": "for limited mobile students teacher",
+    "canonicalKey": "for limited mobile student teacher",
     "aliases": [],
     "kinds": [
       "page"
@@ -4679,7 +4653,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:251",
+        "path": "server/routes/ai.js:241",
         "route": "/match-style",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -4807,32 +4781,6 @@
         "sourceProject": "AIAnimalShelterRescueManager",
         "path": "backend/routes/ai.js:83",
         "route": "/medical-summary",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
-    "name": "Medications Page",
-    "canonicalKey": "medications",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/MedicationsPage"
-    ],
-    "sourceProjects": [
-      "AIAnimalShelterRescueManager"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/pages/MedicationsPage.jsx",
-        "route": "/MedicationsPage",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -5017,7 +4965,7 @@
   },
   {
     "name": "Music Videos Photos Lack AI Curation Suggestion Endpoints",
-    "canonicalKey": "ai curation endpoint lack music photos suggestion videos",
+    "canonicalKey": "ai curation endpoint lack music photo suggestion video",
     "aliases": [],
     "kinds": [
       "page"
@@ -5069,7 +5017,7 @@
   },
   {
     "name": "No Parent Portal For Attendance Grades Messaging",
-    "canonicalKey": "attendance for grades messaging no parent portal",
+    "canonicalKey": "attendance for grade messaging no parent portal",
     "aliases": [],
     "kinds": [
       "page"
@@ -5200,7 +5148,7 @@
       {
         "kind": "api",
         "sourceProject": "AIDanceStudioManager",
-        "path": "server/routes/parentEngage.js:58",
+        "path": "server/routes/parentEngage.js:59",
         "route": "/parent-engage",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -5252,7 +5200,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:184",
+        "path": "server/routes/ai.js:174",
         "route": "/personalize-aftercare",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -5326,6 +5274,13 @@
     ],
     "evidence": [
       {
+        "kind": "api",
+        "sourceProject": "AIPhotographyBusinessManager",
+        "path": "backend/routes/sessions.js:151",
+        "route": "/:id/photos",
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
+      },
+      {
         "kind": "page",
         "sourceProject": "AIPressureWashingExteriorCleaning",
         "path": "client/src/App.js:159",
@@ -5352,13 +5307,6 @@
         "path": "src/app/docs/mobile/photos/page.tsx",
         "route": "/docs/mobile/photos",
         "originApp": "retail-commerce-consumer/local-service-directory"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIPhotographyBusinessManager",
-        "path": "backend/routes/sessions.js:151",
-        "route": "/:id/photos",
-        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
       },
       {
         "kind": "page",
@@ -5396,6 +5344,13 @@
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/PhotosPage.jsx",
+        "route": "/PhotosPage",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
         "kind": "api",
         "sourceProject": "pestControl",
         "path": "backend/src/routes/inspections.js:222",
@@ -5422,12 +5377,31 @@
         "path": "frontend/src/components/Sidebar.js:34",
         "route": "",
         "originApp": "retail-commerce-consumer/classifytravelersecurity"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Placement Score",
+    "canonicalKey": "placement score",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/placement-score"
+    ],
+    "sourceProjects": [
+      "AIAnimalShelterRescueManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
       {
-        "kind": "page",
-        "sourceProject": "AIDanceStudioManager",
-        "path": "client/src/pages/PhotosPage.jsx",
-        "route": "/PhotosPage",
+        "kind": "api",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "backend/routes/shelterWorkflow.js:70",
+        "route": "/placement-score",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -5494,7 +5468,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:479",
+        "path": "server/routes/ai.js:469",
         "route": "/portfolio-classify",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -5938,7 +5912,7 @@
   },
   {
     "name": "Schedules Competitions Recitals Lack AI Endpoints For Schedu",
-    "canonicalKey": "ai competitions endpoints for lack recitals schedu schedules",
+    "canonicalKey": "ai competition endpoint for lack recital schedu schedule",
     "aliases": [],
     "kinds": [
       "page"
@@ -5958,41 +5932,6 @@
         "sourceProject": "AIDanceStudioManager",
         "path": "client/src/App.jsx:109",
         "route": "/gap/schedules-competitions-recitals-lack-ai-endpoints-for-schedu",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      }
-    ]
-  },
-  {
-    "name": "Schedules Page",
-    "canonicalKey": "schedules",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/SchedulesPage"
-    ],
-    "sourceProjects": [
-      "AIDanceStudioManager",
-      "AISalonSpaBookingOptimizer"
-    ],
-    "consolidatedFromApps": [
-      "retail-commerce-consumer/laundry-services",
-      "retail-commerce-consumer/tattoo-body-art-studio-manager"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AISalonSpaBookingOptimizer",
-        "path": "client/src/pages/SchedulesPage.js",
-        "route": "/SchedulesPage",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDanceStudioManager",
-        "path": "client/src/pages/SchedulesPage.jsx",
-        "route": "/SchedulesPage",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -6024,6 +5963,32 @@
     ]
   },
   {
+    "name": "Shelter Operations Readiness",
+    "canonicalKey": "operation readiness shelter",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/shelter-operations-readiness"
+    ],
+    "sourceProjects": [
+      "AIAnimalShelterRescueManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "backend/routes/runtimeAi.js:6",
+        "route": "/shelter-operations-readiness",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
     "name": "Smart Book",
     "canonicalKey": "book smart",
     "aliases": [],
@@ -6043,7 +6008,7 @@
       {
         "kind": "api",
         "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "server/routes/ai.js:410",
+        "path": "server/routes/ai.js:400",
         "route": "/smart-book",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
@@ -6149,7 +6114,7 @@
   },
   {
     "name": "Stray Holds Page",
-    "canonicalKey": "holds stray",
+    "canonicalKey": "hold stray",
     "aliases": [],
     "kinds": [
       "page"
@@ -6726,17 +6691,17 @@
       },
       {
         "kind": "page",
-        "sourceProject": "repairShop",
-        "path": "src/app/(dashboard)/dashboard/tickets/page.tsx",
-        "route": "/dashboard/tickets",
-        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIDanceStudioManager",
         "path": "client/src/pages/TicketsPage.jsx",
         "route": "/TicketsPage",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "repairShop",
+        "path": "src/app/(dashboard)/dashboard/tickets/page.tsx",
+        "route": "/dashboard/tickets",
+        "originApp": "retail-commerce-consumer/youth-sports-league-manager"
       }
     ]
   },
@@ -6817,45 +6782,31 @@
     "evidence": [
       {
         "kind": "page",
-        "sourceProject": "AI3DSpatial",
-        "path": "client/src/App.js:49",
+        "sourceProject": "AICemeteryMemorialParkManager",
+        "path": "client/src/App.js:46",
         "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/laundry-services"
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
       },
       {
         "kind": "page",
-        "sourceProject": "AISalonSpaBookingOptimizer",
-        "path": "client/src/App.js:95",
+        "sourceProject": "AIRVParkCampgroundManager",
+        "path": "frontend/src/App.jsx:77",
         "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/laundry-services"
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
       },
       {
         "kind": "page",
-        "sourceProject": "Boulevard",
-        "path": "src/App.tsx:31",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AI3DSpatial",
+        "sourceProject": "AICemeteryMemorialParkManager",
         "path": "client/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/laundry-services"
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
       },
       {
         "kind": "page",
-        "sourceProject": "AISalonSpaBookingOptimizer",
-        "path": "client/src/pages/TimelineView.jsx",
+        "sourceProject": "AIRVParkCampgroundManager",
+        "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/laundry-services"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "Boulevard",
-        "path": "src/pages/TimelineView.tsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/laundry-services"
+        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
       },
       {
         "kind": "page",
@@ -6898,76 +6849,6 @@
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
         "originApp": "retail-commerce-consumer/commercial-cleaning-operations"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICemeteryMemorialParkManager",
-        "path": "client/src/App.js:46",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRVParkCampgroundManager",
-        "path": "frontend/src/App.jsx:77",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AICemeteryMemorialParkManager",
-        "path": "client/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRVParkCampgroundManager",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/cemetery-memorial-park-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/App.jsx:43",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDanceStudioManager",
-        "path": "client/src/App.jsx:67",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "client/src/App.js:99",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDanceStudioManager",
-        "path": "client/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITattooBodyArtStudioManager",
-        "path": "client/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       },
       {
         "kind": "page",
@@ -7020,13 +6901,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "genericServiceOrder",
-        "path": "frontend/src/App.tsx:31",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/generic-ordering-service-enhanced"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AICarWashChainOptimizer",
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
@@ -7038,6 +6912,48 @@
         "path": "frontend/src/pages/TimelineView.tsx",
         "route": "/TimelineView",
         "originApp": "retail-commerce-consumer/generic-ordering-service-enhanced"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AI3DSpatial",
+        "path": "client/src/App.js:48",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "client/src/App.js:95",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "Boulevard",
+        "path": "src/App.tsx:31",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AI3DSpatial",
+        "path": "client/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AISalonSpaBookingOptimizer",
+        "path": "client/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/laundry-services"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "Boulevard",
+        "path": "src/pages/TimelineView.tsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/laundry-services"
       },
       {
         "kind": "page",
@@ -7055,6 +6971,48 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "frontend/src/App.jsx:43",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/App.jsx:67",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/App.js:99",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITattooBodyArtStudioManager",
+        "path": "client/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "frontend/src/App.js:56",
         "route": "/insights/timeline",
@@ -7069,31 +7027,31 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIPersonalStylist",
-        "path": "frontend/src/App.jsx:60",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "path": "frontend/src/App.jsx:70",
         "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPersonalWardrobeOrganizer",
-        "path": "frontend/src/App.js:69",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/App.jsx:70",
         "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPersonalStylist",
+        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPersonalWardrobeOrganizer",
-        "path": "frontend/src/pages/TimelineView.jsx",
+        "sourceProject": "AIPawnShopSecondhandDealer",
+        "path": "client/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/personal-stylist"
+        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
       },
       {
         "kind": "page",
@@ -7139,31 +7097,31 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
-        "path": "frontend/src/App.jsx:70",
+        "sourceProject": "AIPersonalStylist",
+        "path": "frontend/src/App.jsx:60",
         "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/App.jsx:70",
+        "sourceProject": "AIPersonalWardrobeOrganizer",
+        "path": "frontend/src/App.js:69",
         "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "page",
-        "sourceProject": "AICircularEconomyUpcyclingMarketplace",
+        "sourceProject": "AIPersonalStylist",
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPawnShopSecondhandDealer",
-        "path": "client/src/pages/TimelineView.jsx",
+        "sourceProject": "AIPersonalWardrobeOrganizer",
+        "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/circular-economy-upcycling-marketplace"
+        "originApp": "retail-commerce-consumer/personal-stylist"
       },
       {
         "kind": "api",
@@ -7188,8 +7146,36 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "frontend/src/App.jsx:161",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITravelItineraryPlanner",
+        "path": "frontend/src/App.js:68",
+        "route": "/insights/timeline",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIClassifytravelersecurity",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AITravelItineraryPlanner",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "retail-commerce-consumer/classifytravelersecurity"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIBakeryProductionManager",
-        "path": "frontend/src/App.jsx:489",
+        "path": "frontend/src/App.jsx:490",
         "route": "/insights/timeline",
         "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
       },
@@ -7231,28 +7217,28 @@
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/events.js:477",
+        "path": "backend/src/routes/events.js:476",
         "route": "/:eventId/timeline",
         "originApp": "retail-commerce-consumer/food-flow-order"
       },
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/events.js:491",
+        "path": "backend/src/routes/events.js:490",
         "route": "/registration/:regId/timeline",
         "originApp": "retail-commerce-consumer/food-flow-order"
       },
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/events.js:505",
+        "path": "backend/src/routes/events.js:504",
         "route": "/truck/:truckId/timeline",
         "originApp": "retail-commerce-consumer/food-flow-order"
       },
       {
         "kind": "api",
         "sourceProject": "footTruck",
-        "path": "backend/src/routes/events.js:559",
+        "path": "backend/src/routes/events.js:558",
         "route": "/timeline",
         "originApp": "retail-commerce-consumer/food-flow-order"
       },
@@ -7276,34 +7262,6 @@
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
         "originApp": "retail-commerce-consumer/recipe-meal-planner"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClassifytravelersecurity",
-        "path": "frontend/src/App.jsx:161",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/classifytravelersecurity"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITravelItineraryPlanner",
-        "path": "frontend/src/App.js:68",
-        "route": "/insights/timeline",
-        "originApp": "retail-commerce-consumer/classifytravelersecurity"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIClassifytravelersecurity",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/classifytravelersecurity"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AITravelItineraryPlanner",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "retail-commerce-consumer/classifytravelersecurity"
       }
     ]
   },
@@ -7438,6 +7396,32 @@
         "sourceProject": "AIDanceStudioManager",
         "path": "client/src/pages/TrialClassesPage.jsx",
         "route": "/TrialClassesPage",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      }
+    ]
+  },
+  {
+    "name": "Validation Runs",
+    "canonicalKey": "runs validation",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/validation-runs"
+    ],
+    "sourceProjects": [
+      "AIAnimalShelterRescueManager"
+    ],
+    "consolidatedFromApps": [
+      "retail-commerce-consumer/tattoo-body-art-studio-manager"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "backend/routes/shelterWorkflow.js:72",
+        "route": "/validation-runs",
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
@@ -7614,6 +7598,20 @@
         "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       },
       {
+        "kind": "page",
+        "sourceProject": "AIAnimalShelterRescueManager",
+        "path": "frontend/src/pages/VolunteersPage.jsx",
+        "route": "/VolunteersPage",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDanceStudioManager",
+        "path": "client/src/pages/VolunteersPage.jsx",
+        "route": "/VolunteersPage",
+        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
+      },
+      {
         "kind": "api",
         "sourceProject": "AIYouthSportsLeagueManager",
         "path": "backend/src/routes/extensions.js:128",
@@ -7654,29 +7652,15 @@
         "path": "frontend/src/pages/Volunteers.jsx",
         "route": "/Volunteers",
         "originApp": "retail-commerce-consumer/food-bank-pantry-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIAnimalShelterRescueManager",
-        "path": "frontend/src/pages/VolunteersPage.jsx",
-        "route": "/VolunteersPage",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDanceStudioManager",
-        "path": "client/src/pages/VolunteersPage.jsx",
-        "route": "/VolunteersPage",
-        "originApp": "retail-commerce-consumer/tattoo-body-art-studio-manager"
       }
     ]
   },
   {
-    "name": "Walkins",
+    "name": "Walkins Page",
     "canonicalKey": "walkin",
     "aliases": [
       "Walkin",
-      "Walkins Page"
+      "Walkins"
     ],
     "kinds": [
       "page"
