@@ -15,7 +15,7 @@
   "candidateFeatureCount": 353,
   "eliminatedSimilarFeatures": 127,
   "evidenceCount": 538,
-  "aiPageCount": 29,
+  "aiPageCount": 109,
   "sourceAIPageCount": 29,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
@@ -26,5 +26,11 @@
     "seededRows": 0
   },
   "visibleFeatureCount": 226,
-  "featureVisibilityMode": "all-source-backed"
+  "featureVisibilityMode": "all-source-backed",
+  "featureSurfaces": {
+    "aiFeatures": 109,
+    "generatedAIForms": 80,
+    "tableFeatures": 117,
+    "operationRows": 1755
+  }
 }
